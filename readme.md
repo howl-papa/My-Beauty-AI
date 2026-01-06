@@ -7,6 +7,23 @@
 
 **ai-bo**는 사용자가 복잡한 보험 약관을 쉽게 이해하고 필요한 정보에 접근할 수 있도록 돕는 AI 기반 챗봇 서비스입니다. 특히 어린이 보험에 가입한 부모님들을 위해 어려운 법률 용어와 방대한 문서의 장벽을 허물어, 보험 혜택을 온전히 활용할 수 있도록 지원하는 것을 목표로 합니다.
 
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="./home.png" alt="ai-bo chatbot home" width="100%" />
+        <br />
+        <b>Home 화면</b>
+      </td>
+      <td align="center">
+        <img src="./chat.png" alt="ai-bo chatbot chat" width="100%" />
+        <br />
+        <b>Chat 화면</b>
+      </td>
+    </tr>
+  </table>
+</div>
+
 ## **목차**
 
 - [문제 제기](#문제-제기-)
@@ -31,7 +48,14 @@
 
 ## **우리의 해결책: ai-bo** ✨
 
-**ai-bo**는 '아이보험도우미'의 줄임말로, '내 손안의 따뜻한 전문가'라는 콘셉트의 서비스입니다. 우리는 청구 빈도가 높고 부모가 신청 주체인 **어린이 보험**에 우선적으로 집중하여 문제를 해결하고자 합니다.
+**ai-bo**는 '아이보험도우미'의 줄임말로, '내 손안의 따뜻한 전문가'라는 콘셉트의 서비스입니다.
+청구 빈도가 높고 부모가 신청 주체인 **어린이 보험**에 우선적으로 집중하여 문제를 해결하고자 합니다.
+
+<div align="center">
+  <a href=https://github.com/howl-papa/ai-bo/blob/main/%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%8B%9C%EC%97%B0.mp4>
+    <h3>🎥 시연 영상 보러가기 (Click)</h3>
+  </a>
+</div>
 
 ## **주요 기능**
 
